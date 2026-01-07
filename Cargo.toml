@@ -1,0 +1,15 @@
+[package]
+name = "inky-slint"
+version = "0.1.0"
+edition = "2021"
+build = "build.rs"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+slint = { version = "1.14.1" }
+dither-lib = { git = "https://gitlab.com/efronlicht/dither.git" }
+inky = { git = "https://github.com/cogilvie/inky" }
+
+[build-dependencies]
+slint-build = "1.14.1"
